@@ -1,18 +1,19 @@
 {
-  "name": "unicorn",
-  "version": "1.0.0",
-  "title": "مكتبة unicorn للغة APL",
-  "description": "محاكي المعالجات. كلمات عربية للغة APL تلف حزمة unicorn.",
-  "entry": "unicorn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unicorn"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unicorn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unicorn"
+ "name": "unicorn",
+ "version": "1.0.0",
+ "title": "مكتبة unicorn للغة APL",
+ "description": "محاكي المعالجات. كلمات عربية للغة APL تلف حزمة unicorn.",
+ "entry": "unicorn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unicorn"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unicorn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unicorn",
+ "package": "unicorn"
 }
