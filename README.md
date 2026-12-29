@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة unicorn للغة APL
 
 محاكي المعالجات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unicorn`.
